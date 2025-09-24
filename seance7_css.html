@@ -1,27 +1,28 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <header>
+  <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- ajout du meta name -->
     <title>TP CSS complet</title>
-    <link href="stylesheet" rel="style.css">
-  </header>
+    <link rel="stylesheet" href="style.css"> <!-- inversion entre rel et href, inversion entre head et header -->
+  </head>
 
   <body>
-    <head>
+    <header>
       <h1>Mon site CSS</h1>
       <nav>
         <ul>
           <li><a href="index.html">Accueil</a></li>
           <li><a href="profil.html">Profil</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="contact.html">Contact</a></li>  <!-- changement du lien visé par l'hypertexte (de # à contact.html) -->
         </ul>
       </nav>
-    </head>
+    </header>
 
     <main>
       <section class="carte">
-        <img src="https://via.placeholder.com/200" alt="Photo de Jean Dupont">
-        <h2>Jean Dupont</h2>
+        <img src="C:\Users\Bouar\Downloads\brad pitt.png" alt="Photo de Jean Dupont">
+        <h2>Jean Dupont</h2> <!-- modification de la balise <h> -->
         <p>Développeur passionné par le web et la cybersécurité.</p>
         <button>Contactez-moi</button>
       </section>
@@ -32,9 +33,9 @@
           <p>Ceci est le contenu du premier article.</p>
         </article>
         <article>
-          <h3>Article 2</h3>
+          <h3>Article 2</h3> <!-- Modification de la balise <h5> en <h3> -->
           <p>Ceci est le contenu du deuxième article.</p>
-        </article>
+        </article> 
       </section>
     </main>
 

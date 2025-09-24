@@ -1,0 +1,32 @@
+h1 {
+    color: blue;
+}
+main {
+    color: #606060;
+}
+body {
+  font-family: 'Arial', sans-serif;
+  background-image: url(https://tse4.mm.bing.net/th/id/OIP.BAdZby7N01j-t-oKlTRflQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+a {
+    color: #4CAF50;
+}
+a:hover {
+    color: rgba(248, 50, 0, 0.904);
+}
+h3 {
+    border: 2px solid;
+    padding: 15px;
+    margin: 20px;
+}
+
+img {
+    padding: 15px;
+    margin: 0px;
+    width: 200px;
+    height: 300px;
+    border-radius: 30px;
+}
+header {
+    background-color: burlywood;
+}
